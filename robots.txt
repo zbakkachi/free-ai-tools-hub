@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://free-ai-tools-hub.pages.dev/sitemap.xml
+Sitemap: https://aitoolsfree.pages.dev/sitemap.xml
